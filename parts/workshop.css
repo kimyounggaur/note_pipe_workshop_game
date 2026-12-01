@@ -1,0 +1,44 @@
+/* The notation and the water continue to share exactly the same beat geometry. */
+#app { position:relative; z-index:1; max-width:800px; }
+#app .hud { border-bottom:1px solid #bca773; padding-bottom:3px; gap:5px; }
+#app .iconbtn { background:#f9f6ed; border-color:#b4bcae; border-radius:12px; box-shadow:0 2px 0 #bbc5bd; flex:none; width:44px; height:44px; }
+#app .hud-center { min-width:0; }
+#app .atelier-hud { width:44px; padding:0; }
+#app .atelier-hud .art-icon { width:34px; height:34px; }
+#app .brief { background:linear-gradient(120deg,#f9f5e8,#fffdf7); border-color:#bfb59c; border-left:4px solid #b98b42; box-shadow:0 3px 10px #283c2f0d; }
+#app .tag { background:#dce8df; color:#174e51; }
+#app .stage { background:#fffdf5; border:2px solid #b79857; box-shadow:0 3px 0 #7b633d,0 8px 20px #203d3212; border-radius:12px; }
+#app #score { background:#fffef9; border-bottom:1px solid #e4dbc2; }
+#app .pipes { background:linear-gradient(#f6f3e7,#eeeedd); }
+#app .tube,#app .riser { fill:url(#pipeMetal); stroke:#536e79; stroke-width:1.2; }
+#app .coupler { fill:url(#pipeBrass); stroke:#8b6029; stroke-width:1; }
+#app .bell .b { fill:url(#pipeBrass); }
+#app .water,#app .riserWater { fill:#0e91a9; }
+#app .rowline { stroke:#c8d1c1; }
+#app .chip { border-radius:7px; box-shadow:0 2px 0 #c5c6ad; }
+#app .chip.tie { background:#1c6264; color:white; }
+#app .chip.slur { background:#edce8a; }
+#app .opt { box-shadow:0 2px 0 #b5bca8; border-color:#a5b6ab; border-radius:9px; }
+#app .opt[aria-checked=true] { background:#195c60; border-color:#12464d; box-shadow:inset 0 0 0 1px #c5a65d,0 2px 0 #193f3d; }
+#app .primary { background:linear-gradient(#216c6e,#13494e); border:1px solid #aa8545; box-shadow:inset 0 1px #ffffff3d,0 2px 0 #143b3a; }
+#app .second { background:#f8f6ee; border-color:#a2b3a9; color:#214f52; box-shadow:0 2px 0 #b6c0b2; }
+#app .readout { gap:7px; padding-left:0; }
+#workMascot { display:flex; flex:none; width:32px; height:38px; align-items:center; }
+#workMascot .work-mascot { width:32px; height:38px; object-fit:contain; }
+#readoutText { min-width:0; }
+#app #pad { border:2px solid #b4914a; background:#134f57 url('assets/art/valve_wheel.webp') no-repeat 12px center/76px; padding:8px 14px 8px 96px; box-shadow:inset 0 0 0 2px #ffffff24,0 3px 0 #163b3a; font-size:15px; }
+#app #pad.down { background-color:#0b3238; box-shadow:inset 0 3px 8px #0005; }
+#app #tools button,#app #freeTools button { padding-left:36px; background-image:var(--tool-art); background-position:4px center; background-size:30px auto; background-repeat:no-repeat; }
+#app [data-tool=gap] { --tool-art:url('assets/art/joint_gap.webp'); }
+#app [data-tool=slur] { --tool-art:url('assets/art/joint_slur.webp'); }
+#app [data-tool=tie] { --tool-art:url('assets/art/joint_tie.webp'); }
+#app #trial,#app #countTrial,#app #sceneTrial,#app #freeTrial,#app #hear { background-image:url('assets/art/icon_play_water.webp'); background-position:9px center; background-size:30px; background-repeat:no-repeat; padding-left:40px; }
+#app #machine { font-size:13px; background-image:url('assets/art/icon_machine_valve.webp'); background-repeat:no-repeat; background-size:22px; background-position:3px center; padding:0 3px 0 25px; }
+#workshopDecor { display:none; position:fixed; pointer-events:none; right:calc(50% - 690px); width:265px; top:50%; transform:translateY(-50%); opacity:.96; }
+#workshopDecor .workshop-diorama { width:100%; height:auto; filter:drop-shadow(0 18px 16px #243d2b1c); }
+#workshopDecor[hidden] { display:none!important; }
+@media(min-width:1380px){ #workshopDecor { display:block; } }
+@media(max-width:379px){ #app .hud { gap:3px; } #app .hud h1 { font-size:13px; } #app .dots { gap:3px; } #app .dots i { width:9px; height:9px; } #app #pad { background-size:55px; background-position:8px center; padding-left:70px; font-size:14px; } }
+@media(max-width:349px){ #app .hud.nosound .atelier-hud { display:none; } #app #tools button { padding-left:27px; background-size:23px; } }
+
+@media(max-width:419px){#workMascot{display:none}}

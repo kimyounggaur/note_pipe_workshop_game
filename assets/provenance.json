@@ -1,0 +1,177 @@
+{
+  "collection": "Note_Pipe_Workshop_3D.zip",
+  "library_file_id": "libfile_fde3_f-c89210bcd0a88191b46db9490b0b0b50_92460b995f488191a76771d45bb40546",
+  "source_date": "2026-12-01",
+  "description": "Original project collection created for this game. GLB bytes copied unchanged; PNG renders resized and encoded as transparent WebP for runtime use.",
+  "license": "No additional third-party asset license is declared by the source collection. This provenance record does not grant third-party rights.",
+  "source_sha256": {
+    "workshop_exterior": {
+      "glb": "8fe9643f9c23dcde40c8a8bc01adc9fba39c31412cf46162e56e2708be102261",
+      "png": "a16c89b562675f5e7b34faff83d91b074da52775ee0b5f444df5c5ce88dd2dbf"
+    },
+    "pipe_assembly_workbench": {
+      "glb": "3cfb5c5b45eb77f8172817b1bae1cbf5728ffa788a959c70acdb35856751dcef",
+      "png": "be7aa40ef120932a9f6db88f02a920a57398a672999248b382d5b89468ca723c"
+    },
+    "delivery_station": {
+      "glb": "ef9399e83b39c841e85c440165099936a98adf99dd2ed5cb8e59092cc289b139",
+      "png": "4559398e42b8d3a3999d167890d3b342f35a9db052771c28b98d5a234206ac40"
+    },
+    "repair_station": {
+      "glb": "6a9558b3c3150752ea2d8cd70491750570214fcc39c7da475dd39e1fc25eaa8b",
+      "png": "f55b2666c1eb2a244ab9c3b1596eda98c6d3cb43573b318b420ff8010f5f4327"
+    },
+    "blueprint_archive": {
+      "glb": "0dca3db05c81b233b14ab06c590b2b584444e74307b4b65e1bd2ada39d012c1e",
+      "png": "bc79f848c6f87cbbb7413eec6b35617183db5bbabfe8daadaa14e01fb4c882e5"
+    },
+    "straight_steel_pipe": {
+      "glb": "e517790d163348807b1746138a95577fad29d48f062f9cdc4aa516cb005a774f",
+      "png": "ca95b7ecd502baf712eb0f94bdbd0bb8aeb450a01e304396fa0387cf9e0517c6"
+    },
+    "elbow_steel_pipe": {
+      "glb": "9a3eb5b91873fbc56867995025184c6b9cc16de859230131d736384d65201fa9",
+      "png": "00dbdc4d6f6318bf285f90359eb891222c37d67ce0e9f9dbd1f45ce421811d88"
+    },
+    "brass_coupling": {
+      "glb": "14c1b12a501602e7dd427192e0cdd9314cda1f5ad93fefef3e149ee1c5a6255b",
+      "png": "1c178b7c5fb9bd3526a1af3ee9102cd9131b53e85f7b45e2477366edf0e16b1e"
+    },
+    "valve_wheel": {
+      "glb": "92d8effb32e3de730ca562702246471281bd59f67209af758c83e42bec21a18f",
+      "png": "99a4449a3b45048dd6207e958cd47c9cab78e455b41a222d3ff1a01a313716d8"
+    },
+    "sound_bell": {
+      "glb": "2859ff48c17b40f43830de93a2794b1a6c833de6fb01e9817a6cf40b9334a863",
+      "png": "c3242dba2e08cc360a91e4f3d1105c2184806f7f128f51ed2582eab705c78377"
+    },
+    "water_drop_indicator": {
+      "glb": "b5fc287ba6583d30ebc547fb12464307fea852e8314a0a748347f6e007515797",
+      "png": "95e6416eb65fc71c7ba61c4ef73c35c25f5e4c45d5ac7b6371bf965b3ce55280"
+    },
+    "blueprint_scroll": {
+      "glb": "40fd7c4e09e156775c9969168c0b7b6ac620bec57baff3a4dce7a2fda1f64f2c",
+      "png": "417a40d803b87786075e69e283f19008fc58fe8e1f247c74b53a823445df7705"
+    },
+    "toolbox": {
+      "glb": "b7cac1abf8313867d25bb0d13a74b2b13798f3948758491a022312bc5ca02ef4",
+      "png": "38a948bf7cb61bc67b13f9e02a3f787353b68fbb36531e2f3976c48f3c434f3d"
+    },
+    "delivery_crate": {
+      "glb": "05a44803ed74d41773d984b7ce18a145998307a29a8469e84a9b51106043fd74",
+      "png": "a23a1ac2af1d457f44473e4ec1815f413f11bf82f52ae9b70f87cad75cc08743"
+    },
+    "completion_stamp": {
+      "glb": "90261d5ea54440c830828bf991e4dfb3da9ece4d0dedfa7d649b2cbf0def330a",
+      "png": "f2d1acc93c684a7cec77c90c9c379ecb50f01d9021897de343faacf69be4b730"
+    },
+    "joint_gap": {
+      "glb": "d5953fe87843c537bd4fc321355a9a6f85d4fa81fd681d5562761479eb3f689b",
+      "png": "5749c8f71b91ce311e3848dfd7e7d93c6dffb163da125cc0358b45082e0cff93"
+    },
+    "joint_slur": {
+      "glb": "b62d26d9f466be2e68171dd5c260caefad5bc45198988b11ace7501598ccc145",
+      "png": "58280925afce42ee7ef2c08f4037385f67494097478af3dfe7970e65fa1e993b"
+    },
+    "joint_tie": {
+      "glb": "25167a97a77941cb65aba3dce254aea54d2d15c82df9c29af37e8778386d5d2e",
+      "png": "c4d3ced144896b52af4bb52692b8e8bd1674fb59e6ae8db2e745ef651bfe2432"
+    },
+    "workshop_title_landscape": {
+      "glb": "e3c68e55874bb93b83890bda3b52e9dae21e0b8e2b83d21f72ab785276c8c3d7",
+      "png": "cb4d74b0593b9be87c3e9e1688615b803410f25a62a4d25015e33abaec581c17"
+    },
+    "workshop_mobile_portrait": {
+      "glb": "b5136131a3d32520a54e1d0f51afa01a1b0b7051a7f396bfcd618b4067a791df",
+      "png": "0e275c11d2258ef9228055db6da4d4a6f190f58285af3b01da80dcb99cf6ee48"
+    },
+    "blueprint_workbench_quiet": {
+      "glb": "88c0ec3dfaf55820da8fd72a692bc709916e233de18981abb7ff5827ecf840c8",
+      "png": "99bfed7f199fddf33245bf4e6887ce81d1dd645e1556df1cba6204eb0fa9e517"
+    },
+    "workshop_evening_celebration": {
+      "glb": "fdbe18c35d9c7bb8f908df43d89fd1cdfabf122264682e0b13e55e5569e7cfb9",
+      "png": "c1e96461806cc48a38c3a3b1eaceb298e393dda470ad96e7739174308f952792"
+    },
+    "workshop_concept": {
+      "glb": "ce6461e90115124b46085af0f6fd49123a007b1c6fcb62b223775f13c0bb6973",
+      "png": "27fe45d72ab2bad5c8edac2d455be834fe3462f2c2940380e24c58498b038281"
+    },
+    "button_primary_selected": {
+      "glb": "d0709584a0338b2bfea46cb55105d8962cf5ce15884a8ee80aad2422fa64e52c",
+      "png": "cb08e2e9350536c90022902f520d9f41d5bb322b3ccc72c07e094be49def9383"
+    },
+    "button_secondary_neutral": {
+      "glb": "860067d81b92a20e535f43d68c9967dab4bc09d15553d76f8c433f9e09cabeb4",
+      "png": "c34f2256039221ccd542ee3c6e9dc7fc1fd493417e512005f43fbca86c1c507d"
+    },
+    "panel_job_card": {
+      "glb": "e1c327a3fc2310853722e1b588d9431485f2b1f9f9245cfcb0a6693358dfbcfb",
+      "png": "427e87da03a6e8faeea3f8e4d8fc15f7f4fb93001856f5eec02bfd6e1934a1cf"
+    },
+    "panel_blueprint_card": {
+      "glb": "424c56b50073c0afedd48d24a8a633dd01f5fc6afbbf3f304dd2ccec35028b1e",
+      "png": "8b1e5faf8ab434ba453e8e4b4ae8c39d6b007afd3901f6b1bb278eea9be25f4b"
+    },
+    "focus_ring": {
+      "glb": "939ca4538cee19f8c8e9210c008e9a08c66c98462a328b10e29be81cb8d6d2ac",
+      "png": "0abd72c1b13d92138f59a6d2da4a49f53d06c675a627d152601a21f6ca4e2141"
+    },
+    "icon_play_water": {
+      "glb": "dce676e38bb0f4361729c0fae6ed36f2a694690c913b0195346e5310be304582",
+      "png": "5781806d36bf09cb71990ebb03eb792dcaaf4be8624656dc93b53d49bf0193a5"
+    },
+    "icon_machine_valve": {
+      "glb": "30c77c3f75c9e01a536a404894bb162825357e99cc3c58f1d26b11acf4ba5d26",
+      "png": "4026736ab6acf1a6356635b60254501f0dc7d65e2d2f25ce633fcdaee2ae8067"
+    },
+    "icon_slow_metronome": {
+      "glb": "952942e5ae213286b453633fff79e2125a23e77e53c08a48d3773e279a591012",
+      "png": "428a4e7039d0ecdb7c449494e547e4e15adb34a25f46e1bdc81899a2fb49d676"
+    },
+    "icon_sound": {
+      "glb": "e8f60ba7b2c79d6823f1a69be5280788b03a3cb520d35dff52dd9f35b30ef0b1",
+      "png": "d20c19635cfd29ff10b3b5be1401e019b5d3e41d1b6713a0bfd51b62e8a95341"
+    },
+    "icon_settings": {
+      "glb": "8b59d4c621d60816dd3de8a956fd6ffb6cb3e42a2595750cbf23aeb7f8c1d753",
+      "png": "62447e7ae9b5742f7443c9ac1b5dc3ef892c882c7ff46e48b813ee795c7b3a87"
+    },
+    "icon_home": {
+      "glb": "5eab32f8751f9034a1facbb371d5478e04491a32807b1504b635360aa6f7890e",
+      "png": "9424d4e7af18642b05b0c2fea722b963365ab4441b96260b4351b3c96a30392e"
+    },
+    "icon_book": {
+      "glb": "3625587427d36a0acda02de755409f884a46b533a6da0fa78661dd304907ece5",
+      "png": "d7026009a7eedfe1b48ef9b39514598ba22a7c4a58f9e4e0f060efea19ee5f02"
+    },
+    "icon_back": {
+      "glb": "05ed0deb22bb8ca7a0c22abd8489d1144b89d20c81d74a1f9da511109503f561",
+      "png": "bfcfef892a00da66ca0509f888179300f95d8c85c43eecee18dfe0f73eb93144"
+    },
+    "icon_locked": {
+      "glb": "f3049b27ae975a46d24fda1b760d1446f5e6c49e7ba5885973d997126b7a9c99",
+      "png": "8b93cbf08c800e70500fef40e0da486e127ebca235e60d4e954721c3ea1893bd"
+    },
+    "icon_stamp": {
+      "glb": "6bf0b867996a74d9aeec806552a3e8ddd2e788ab720a4798fc34fde52ee0f79c",
+      "png": "a7435c4d7ffcbe34aca15f7655cf5d3e60799113d1143e2f2d635541b43b7d65"
+    },
+    "bangul": {
+      "glb": "941e0fc06406f8fe4b7b5e17a7470066a144813bda1ba8d68539d434f1289bc8",
+      "png": "816c9fc7e49b279ac9aa4f26cd305a0f93529f2bfd40b6f16876fb4984f089ce"
+    },
+    "bangul_joy": {
+      "glb": "e31359583ee58c3889acc001ad2768ce6bfc67ca3ddab4aac4fb6fd5d4c8dd1a",
+      "png": "237c9afde1092ab2aecc56815a6678d844727d941ef4897e537bc2afbfc1ca18"
+    },
+    "bangul_curious": {
+      "glb": "8e4184f230a13079ccda2140b765117c78707b10367c7f472f73792f316cf1bb",
+      "png": "7b6b0e286e4b2eef7dfea45680bb5ad1209c97010eccd59ac2ff0732c2b6f5cc"
+    },
+    "bangul_counting": {
+      "glb": "7252a09d55e231d533ea9cc1aa9fd25a79e2a1daabb7a8b092716381bb2aebfe",
+      "png": "48d7f95f1efadabcaa116f91859119b6be508fa087a98a6658a1c2c61c9e0485"
+    }
+  }
+}

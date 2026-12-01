@@ -6,13 +6,14 @@ function runTestsScreen(){
  setState({screen:'tests'});$('app').hidden=true;$('screen').hidden=false;$('screenContent').innerHTML=testResultsMarkup();
  runLayoutSuite();
 }
-function runLayoutFrame(){
+async function runLayoutFrame(){
  audioEngine.stop();save=defaultSave();save.settings.soundChecked=true;save.scenes=SCENES.map(s=>s.id);for(const d of DAYS)save.days[d.id].passed=true;persist=()=>{};audioEngine.play=()=>null;focusMain=()=>{};
  let scenes=0,failures=[],maxLines=0,align=0,curves=0;
  const measure=(el)=>{const css=getComputedStyle(el),line=parseFloat(css.lineHeight);return Math.ceil((el.scrollHeight-.5)/line);};
  const checkText=(id,text)=>{const el=$(id);el.textContent=text;const lines=measure(el);maxLines=Math.max(maxLines,lines);if(lines>2)failures.push({type:'text',id,text,lines});};
  const originalRender=render;
  for(let d=0;d<DAYS.length;d++)for(let i=0;i<DAYS[d].jobs.length;i++){
+  await new Promise(resolve=>requestAnimationFrame(resolve));
   const seed={...DAYS[d].jobs[i],tools:DAYS[d].tools},job=makeJob(seed);
   for(const phase of seed.ask==='count'?['count','deliver']:['pipe','valve','deliver']){
    setState({screen:'work',day:d,idx:i,phase,free:false,scene:null,sub:'ready',joints:job.joints,results:[],currentResult:null,lowOk:true,msg:{tone:'',text:''},bad:[],marks:null,picked:null,dead:[]});scenes++;

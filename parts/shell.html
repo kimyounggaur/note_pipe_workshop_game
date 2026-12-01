@@ -13,12 +13,13 @@
   <header class="hud" id="hud">
     <button type="button" class="iconbtn" id="home" aria-label="작업일 지도로"><svg><use href="#i-home"/></svg></button>
     <button id="soundChip" class="chipbtn" type="button">소리 켜기</button><div class="hud-center"><h1 id="dayName">음표 파이프 공방</h1><div class="dots" id="dots" role="img" aria-label="의뢰 진행"></div></div>
+    <button type="button" class="iconbtn atelier-hud" id="openAtelier" aria-label="공방 둘러보기" onclick="openAtelier()"><img src="assets/art/icon_home.webp" class="art-icon" width="34" height="34" alt=""></button>
     <button type="button" class="iconbtn" id="openSettings" aria-label="설정"><svg><use href="#i-settings"/></svg></button>
     <button type="button" class="iconbtn" id="fullscreen" aria-label="전체 화면 (0)"><svg><use href="#i-fullscreen"/></svg></button>
   </header>
   <section class="card brief" id="brief" aria-label="의뢰"><span class="tag" id="askTag"></span><p id="briefText"></p><button type="button" class="second" id="hear" hidden>의뢰 듣기</button></section>
   <section class="card stage" id="stage" aria-label="설계도와 물길"><svg id="score" role="img"></svg><div class="pipes" id="pipesWrap"><svg id="pipes" role="img"></svg><div id="joints"></div><div class="veil" id="veil" hidden>물길은 답한 뒤에 보여요</div></div></section>
-  <p class="readout" id="readout" role="status"><span id="readoutText"></span></p>
+  <p class="readout" id="readout" role="status"><span id="workMascot" aria-hidden="true"></span><span id="readoutText"></span></p>
   <div class="controls" id="controls">
     <div class="grp" id="g-count" hidden><div class="row" id="choices" role="radiogroup" aria-label="보기"></div><div class="row"><button type="button" class="second" id="countTrial" hidden>물 틀기</button><button type="button" class="primary" id="confirm">확정</button></div></div>
     <div class="grp" id="g-pipe" hidden><div class="row" id="tools" role="radiogroup" aria-label="도구"><button type="button" class="opt" role="radio" id="tool-gap" data-tool="gap">떼기</button><button type="button" class="opt" role="radio" id="tool-slur" data-tool="slur">잇기</button><button type="button" class="opt" role="radio" id="tool-tie" data-tool="tie">붙이기</button></div><div class="row"><button type="button" class="second" id="trial">물 틀기</button><button type="button" class="primary" id="inspect">검수</button></div></div>
@@ -28,5 +29,6 @@
     <div class="grp" id="g-free" hidden><div class="row" id="freeTools"><button type="button" class="opt" data-tool="gap">떼기</button><button type="button" class="opt" data-tool="slur">잇기</button><button type="button" class="opt" data-tool="tie">붙이기</button></div><div class="row"><button type="button" class="second" id="freeTrial">물 틀기</button><button type="button" class="primary" id="freeValve">밸브 연습</button></div></div>
   </div>
 </main>
+<aside id="workshopDecor" aria-hidden="true" hidden></aside>
 <div class="sheet" id="overlay" hidden><div class="panel" id="overlayContent" role="dialog" aria-modal="true" tabindex="-1"></div></div>
 <div id="toast" role="status" hidden></div>

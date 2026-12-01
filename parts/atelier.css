@@ -1,0 +1,23 @@
+.panel.atelier-panel{width:min(920px,calc(100vw - 24px));max-width:920px;padding:20px;overflow:auto;max-height:calc(100dvh - 24px);border-radius:20px;background:#f5f2e8}
+.atelier{display:grid;gap:12px;min-width:0;color:#213b3e}
+.atelier-header{display:flex;gap:12px;align-items:flex-start;justify-content:space-between}
+.atelier-header h2{margin:0;font-size:24px;line-height:1.2;letter-spacing:-.7px}
+.atelier-header p{margin:7px 0 0;color:#536664;font-size:14px;line-height:1.5}
+.atelier-header .atelier-close{flex:none;padding:9px 14px;min-height:44px}
+.atelier-pickers{display:grid;grid-template-columns:1fr 1.3fr;gap:12px}
+.atelier-pickers label{display:grid;gap:5px;font-size:13px;font-weight:750;min-width:0}
+.atelier-pickers select{width:100%;min-width:0;min-height:44px;padding:8px 34px 8px 12px;font:inherit;font-size:15px;color:#213b3e;border:1px solid #a1b1aa;border-radius:10px;background:#fffdf5;appearance:auto}
+.atelier-stage{position:relative;width:100%;height:clamp(210px,45dvh,430px);min-height:210px;border:1px solid #b8c5bd;border-radius:14px;overflow:hidden;background:radial-gradient(ellipse at 50% 42%,#fffdf0 0,#dde5dc 74%)}
+.atelier-stage>img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:16px}
+.atelier-stage>img[hidden]{display:none}
+.atelier-canvas{position:absolute;inset:0;visibility:hidden;min-width:0;min-height:0}
+.atelier-stage.has-model .atelier-canvas{visibility:visible}
+.atelier-canvas canvas{display:block;width:100%;height:100%;touch-action:none;outline-offset:-5px}
+.atelier-canvas canvas:focus-visible{outline:3px solid #146b70}
+.atelier-status{margin:0;text-align:center;min-height:1.5em;font-size:14px;font-weight:750;color:#365753}
+.atelier-tools{display:flex;justify-content:center;gap:8px}
+.atelier-tools button{min-width:48px;min-height:44px;font-size:17px;padding:8px 14px;background:#fffdf5;color:#234e50;border:1px solid #a7b6ad;border-radius:10px}
+.atelier-tools button:disabled{opacity:.4}
+.atelier-tools button:last-child{font-size:14px}
+.atelier-help{margin:0;text-align:center;color:#5b6e68;font-size:12px;line-height:1.7}
+@media(max-width:420px){.panel.atelier-panel{padding:14px;width:calc(100vw - 16px);max-height:calc(100dvh - 16px)}.atelier{gap:10px}.atelier-header h2{font-size:21px}.atelier-header p{font-size:12px}.atelier-pickers{gap:8px;grid-template-columns:1fr 1.2fr}.atelier-pickers select{font-size:13px;padding-left:8px}.atelier-stage{height:35dvh;min-height:190px}.atelier-help{font-size:11px}}

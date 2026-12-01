@@ -43,7 +43,7 @@ function buildScore(g, job, showCurves) {
 }
 function buildPipes(g, job, o) {
   const st = starts(job).map(num), yc = (p) => PTOP + (5 - stepOf(p)) * g.row + TH / 2, rulerY = PTOP + 5 * g.row + TH + 6, H = rulerY + RULER, list = sounds(job);
-  let back = "", tubes = "", front = "";
+  let back = `<defs><linearGradient id="pipeMetal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f5f7ef"/><stop offset=".28" stop-color="#bbcdd0"/><stop offset=".58" stop-color="#6e8c97"/><stop offset=".83" stop-color="#c4d7d9"/><stop offset="1" stop-color="#69828b"/></linearGradient><linearGradient id="pipeBrass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff0b3"/><stop offset=".36" stop-color="#e1b758"/><stop offset="1" stop-color="#a97929"/></linearGradient></defs>`, tubes = "", front = "";
   for (let s = 0; s <= 5; s++) {
     const yy = PTOP + (5 - s) * g.row + TH / 2;
     back += `<line class="rowline" x1="${GL}" x2="${g.W - PR}" y1="${yy}" y2="${yy}"/><text class="rowname" x="10" y="${yy + 4}">${solfa({ letter: s, oct: 4 })}</text>`;

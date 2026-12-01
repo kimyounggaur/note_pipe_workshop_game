@@ -1,0 +1,384 @@
+{
+  "game": "음표 파이프 공방",
+  "up_axis": "Y",
+  "assets": [
+    {
+      "id": "workshop_exterior",
+      "name_ko": "음표 파이프 공방",
+      "category": "01_buildings",
+      "art": "assets/art/workshop_exterior.webp",
+      "model": "assets/models/workshop_exterior.glb",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "id": "pipe_assembly_workbench",
+      "name_ko": "배관 조립 작업대",
+      "category": "01_buildings",
+      "art": "assets/art/pipe_assembly_workbench.webp",
+      "model": "assets/models/pipe_assembly_workbench.glb",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "id": "delivery_station",
+      "name_ko": "납품대",
+      "category": "01_buildings",
+      "art": "assets/art/delivery_station.webp",
+      "model": "assets/models/delivery_station.glb",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "id": "repair_station",
+      "name_ko": "수리 작업대",
+      "category": "01_buildings",
+      "art": "assets/art/repair_station.webp",
+      "model": "assets/models/repair_station.glb",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "id": "blueprint_archive",
+      "name_ko": "도면 보관 선반",
+      "category": "01_buildings",
+      "art": "assets/art/blueprint_archive.webp",
+      "model": "assets/models/blueprint_archive.glb",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "id": "straight_steel_pipe",
+      "name_ko": "직선 강철관",
+      "category": "02_objects",
+      "art": "assets/art/straight_steel_pipe.webp",
+      "model": "assets/models/straight_steel_pipe.glb",
+      "width": 320,
+      "height": 320
+    },
+    {
+      "id": "elbow_steel_pipe",
+      "name_ko": "곡선 강철관",
+      "category": "02_objects",
+      "art": "assets/art/elbow_steel_pipe.webp",
+      "model": "assets/models/elbow_steel_pipe.glb",
+      "width": 320,
+      "height": 320
+    },
+    {
+      "id": "brass_coupling",
+      "name_ko": "놋쇠 이음쇠",
+      "category": "02_objects",
+      "art": "assets/art/brass_coupling.webp",
+      "model": "assets/models/brass_coupling.glb",
+      "width": 320,
+      "height": 320
+    },
+    {
+      "id": "valve_wheel",
+      "name_ko": "밸브 손잡이",
+      "category": "02_objects",
+      "art": "assets/art/valve_wheel.webp",
+      "model": "assets/models/valve_wheel.glb",
+      "width": 320,
+      "height": 320
+    },
+    {
+      "id": "sound_bell",
+      "name_ko": "소리 종",
+      "category": "02_objects",
+      "art": "assets/art/sound_bell.webp",
+      "model": "assets/models/sound_bell.glb",
+      "width": 320,
+      "height": 320
+    },
+    {
+      "id": "water_drop_indicator",
+      "name_ko": "물방울 표시",
+      "category": "02_objects",
+      "art": "assets/art/water_drop_indicator.webp",
+      "model": "assets/models/water_drop_indicator.glb",
+      "width": 320,
+      "height": 320
+    },
+    {
+      "id": "blueprint_scroll",
+      "name_ko": "설계도 두루마리",
+      "category": "02_objects",
+      "art": "assets/art/blueprint_scroll.webp",
+      "model": "assets/models/blueprint_scroll.glb",
+      "width": 320,
+      "height": 320
+    },
+    {
+      "id": "toolbox",
+      "name_ko": "공구함",
+      "category": "02_objects",
+      "art": "assets/art/toolbox.webp",
+      "model": "assets/models/toolbox.glb",
+      "width": 320,
+      "height": 320
+    },
+    {
+      "id": "delivery_crate",
+      "name_ko": "납품 상자",
+      "category": "02_objects",
+      "art": "assets/art/delivery_crate.webp",
+      "model": "assets/models/delivery_crate.glb",
+      "width": 320,
+      "height": 320
+    },
+    {
+      "id": "completion_stamp",
+      "name_ko": "완료 도장",
+      "category": "02_objects",
+      "art": "assets/art/completion_stamp.webp",
+      "model": "assets/models/completion_stamp.glb",
+      "width": 320,
+      "height": 320
+    },
+    {
+      "id": "joint_gap",
+      "name_ko": "뗌",
+      "category": "02_objects",
+      "art": "assets/art/joint_gap.webp",
+      "model": "assets/models/joint_gap.glb",
+      "width": 320,
+      "height": 320
+    },
+    {
+      "id": "joint_slur",
+      "name_ko": "이음",
+      "category": "02_objects",
+      "art": "assets/art/joint_slur.webp",
+      "model": "assets/models/joint_slur.glb",
+      "width": 320,
+      "height": 320
+    },
+    {
+      "id": "joint_tie",
+      "name_ko": "붙임",
+      "category": "02_objects",
+      "art": "assets/art/joint_tie.webp",
+      "model": "assets/models/joint_tie.glb",
+      "width": 320,
+      "height": 320
+    },
+    {
+      "id": "workshop_title_landscape",
+      "name_ko": "타이틀 공방",
+      "category": "03_backgrounds",
+      "art": "assets/art/workshop_title_landscape.webp",
+      "model": "assets/models/workshop_title_landscape.glb",
+      "width": 800,
+      "height": 450
+    },
+    {
+      "id": "workshop_mobile_portrait",
+      "name_ko": "세로형 공방",
+      "category": "03_backgrounds",
+      "art": "assets/art/workshop_mobile_portrait.webp",
+      "model": "assets/models/workshop_mobile_portrait.glb",
+      "width": 450,
+      "height": 800
+    },
+    {
+      "id": "blueprint_workbench_quiet",
+      "name_ko": "설계 작업대",
+      "category": "03_backgrounds",
+      "art": "assets/art/blueprint_workbench_quiet.webp",
+      "model": "assets/models/blueprint_workbench_quiet.glb",
+      "width": 800,
+      "height": 450
+    },
+    {
+      "id": "workshop_evening_celebration",
+      "name_ko": "저녁의 공방",
+      "category": "03_backgrounds",
+      "art": "assets/art/workshop_evening_celebration.webp",
+      "model": "assets/models/workshop_evening_celebration.glb",
+      "width": 800,
+      "height": 450
+    },
+    {
+      "id": "workshop_concept",
+      "name_ko": "공방 콘셉트 디오라마",
+      "category": "03_backgrounds",
+      "art": "assets/art/workshop_concept.webp",
+      "model": "assets/models/workshop_concept.glb",
+      "width": 800,
+      "height": 533
+    },
+    {
+      "id": "button_primary_selected",
+      "name_ko": "선택 버튼",
+      "category": "04_ui",
+      "art": "assets/art/button_primary_selected.webp",
+      "model": "assets/models/button_primary_selected.glb",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "id": "button_secondary_neutral",
+      "name_ko": "보조 버튼",
+      "category": "04_ui",
+      "art": "assets/art/button_secondary_neutral.webp",
+      "model": "assets/models/button_secondary_neutral.glb",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "id": "panel_job_card",
+      "name_ko": "의뢰 카드",
+      "category": "04_ui",
+      "art": "assets/art/panel_job_card.webp",
+      "model": "assets/models/panel_job_card.glb",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "id": "panel_blueprint_card",
+      "name_ko": "도면 카드",
+      "category": "04_ui",
+      "art": "assets/art/panel_blueprint_card.webp",
+      "model": "assets/models/panel_blueprint_card.glb",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "id": "focus_ring",
+      "name_ko": "포커스 테두리",
+      "category": "04_ui",
+      "art": "assets/art/focus_ring.webp",
+      "model": "assets/models/focus_ring.glb",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "id": "icon_play_water",
+      "name_ko": "물 틀기",
+      "category": "04_ui",
+      "art": "assets/art/icon_play_water.webp",
+      "model": "assets/models/icon_play_water.glb",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "id": "icon_machine_valve",
+      "name_ko": "기계 밸브",
+      "category": "04_ui",
+      "art": "assets/art/icon_machine_valve.webp",
+      "model": "assets/models/icon_machine_valve.glb",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "id": "icon_slow_metronome",
+      "name_ko": "느리게",
+      "category": "04_ui",
+      "art": "assets/art/icon_slow_metronome.webp",
+      "model": "assets/models/icon_slow_metronome.glb",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "id": "icon_sound",
+      "name_ko": "소리",
+      "category": "04_ui",
+      "art": "assets/art/icon_sound.webp",
+      "model": "assets/models/icon_sound.glb",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "id": "icon_settings",
+      "name_ko": "설정",
+      "category": "04_ui",
+      "art": "assets/art/icon_settings.webp",
+      "model": "assets/models/icon_settings.glb",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "id": "icon_home",
+      "name_ko": "홈",
+      "category": "04_ui",
+      "art": "assets/art/icon_home.webp",
+      "model": "assets/models/icon_home.glb",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "id": "icon_book",
+      "name_ko": "도면첩",
+      "category": "04_ui",
+      "art": "assets/art/icon_book.webp",
+      "model": "assets/models/icon_book.glb",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "id": "icon_back",
+      "name_ko": "뒤로",
+      "category": "04_ui",
+      "art": "assets/art/icon_back.webp",
+      "model": "assets/models/icon_back.glb",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "id": "icon_locked",
+      "name_ko": "잠금",
+      "category": "04_ui",
+      "art": "assets/art/icon_locked.webp",
+      "model": "assets/models/icon_locked.glb",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "id": "icon_stamp",
+      "name_ko": "도장",
+      "category": "04_ui",
+      "art": "assets/art/icon_stamp.webp",
+      "model": "assets/models/icon_stamp.glb",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "id": "bangul",
+      "name_ko": "기본",
+      "category": "05_character",
+      "art": "assets/art/bangul.webp",
+      "model": "assets/models/bangul.glb",
+      "width": 320,
+      "height": 320
+    },
+    {
+      "id": "bangul_joy",
+      "name_ko": "기쁨",
+      "category": "05_character",
+      "art": "assets/art/bangul_joy.webp",
+      "model": "assets/models/bangul_joy.glb",
+      "width": 320,
+      "height": 320
+    },
+    {
+      "id": "bangul_curious",
+      "name_ko": "갸웃",
+      "category": "05_character",
+      "art": "assets/art/bangul_curious.webp",
+      "model": "assets/models/bangul_curious.glb",
+      "width": 320,
+      "height": 320
+    },
+    {
+      "id": "bangul_counting",
+      "name_ko": "세는 중",
+      "category": "05_character",
+      "art": "assets/art/bangul_counting.webp",
+      "model": "assets/models/bangul_counting.glb",
+      "width": 320,
+      "height": 320
+    }
+  ]
+}
